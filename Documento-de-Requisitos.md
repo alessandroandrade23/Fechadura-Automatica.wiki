@@ -5,4 +5,4 @@ Quando o botão físico for pressionado, o equipamento enviará uma notificaçã
 Caso o usuário confirme com sim a notificação enviada ao celular, o aplicativo enviará como resposta ao equipamento o comando para abertura da fechadura e o aplicativo registrará no histórico, caso o usuário confirme com não, a fechadura não irá abrir e também será registrado no histórico.
 
 ### Requisito 3: Registrar evento na tela de histórico
-Ao confirmar a decisão de sim/não, o app registrará a decisão confirmada e o horário do evento.
+Ao confirmar a decisão de sim/não, o aplicativo registrará a decisão confirmada e o horário do evento.
