@@ -1,8 +1,8 @@
-Requisito 1: Receber Notificação do equipamento
+### Requisito 1: Receber Notificação do equipamento
 Quando o botão físico for pressionado, o equipamento enviará uma notificação para o celular. O celular ao receber a notificação exibirá uma tela solicitando que o usuário confirme ou rejeite a solicitação de abertura da fechadura.
 
-Requisito 2: Enviar comando para o equipamento
+### Requisito 2: Enviar comando para o equipamento
 Caso o usuário confirme com sim a notificação enviada ao celular o aplicativo enviará como resposta ao equipamento o comando para abertura da fechadura e o aplicativo registrará no histórico, caso o usuário confirme com não, a fechadura não irá abrir e também será registrado no histórico.
 
-Requisito 3: Registrar evento na tela de histórico
+### Requisito 3: Registrar evento na tela de histórico
 Ao confirmar a decisão de sim/não, o app registrará a decisão confirmada e o horário do evento.
