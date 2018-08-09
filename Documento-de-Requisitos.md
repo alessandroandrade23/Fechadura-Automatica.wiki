@@ -1,4 +1,4 @@
-### Requisito 1: Receber Notificação do equipamento
+### Requisito 1: Receber notificação do equipamento
 Quando o botão físico for pressionado, o equipamento enviará uma notificação para o celular. O celular ao receber a notificação exibirá uma tela solicitando que o usuário confirme ou rejeite a solicitação de abertura da fechadura.
 
 ### Requisito 2: Enviar comando para o equipamento
