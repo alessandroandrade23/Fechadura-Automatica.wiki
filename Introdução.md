@@ -1,7 +1,7 @@
 ### O que é?
 O projeto trata-se de um controlador de fechadura via dispositivos móveis.
 
-### Para Quem?
+### Para quem?
 Este aplicativo será destinado a qualquer tipo de público, desde usuários domésticos até empresas.
 
 ### Para quê?
