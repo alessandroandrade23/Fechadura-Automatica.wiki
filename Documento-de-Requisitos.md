@@ -6,3 +6,6 @@ Caso o usuário confirme com sim a notificação enviada ao celular, o aplicativ
 
 ### Requisito 3: Registrar evento na tela de histórico
 Ao confirmar a decisão de sim/não, o aplicativo registrará a decisão confirmada e o horário do evento.
+
+### Requisito 4: Suporte para android 4.0+
+O aplicativo deverá ter suporte para dispositivos com android 4.0 ou superiores.
