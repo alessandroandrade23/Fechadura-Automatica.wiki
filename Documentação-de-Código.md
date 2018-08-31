@@ -27,3 +27,9 @@ dobro(x)
    Esta função retorna o dobro do número x
 ```
 
+Também pode ser acessada através do atributo __ doc __ na função:
+
+```python
+ >>> print dobro.__doc__
+Esta função retorna o dobro do número x
+```
