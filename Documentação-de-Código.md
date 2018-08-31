@@ -51,8 +51,8 @@ O modelo de documentação seguirá as seguintes regras:
 * @author Alessandro
 *
 * Esta activity exibe o histórico dos eventos da fechadura
-* utiliza Swipe to refresh
+* utiliza Swipe-to-Refresh
 *
-* @see RecyclerView
-* @link https://developer.android.com/guide/topics/ui/layout/recyclerview
+* @see Swipe-to-Refresh
+* @link https://developer.android.com/training/swipe/add-swipe-interface
 */
