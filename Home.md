@@ -1,1 +1,1 @@
-Welcome to the Fechadura-Automatica wiki!
+``Welcome to the Fechadura-Automatica wiki!``
