@@ -33,3 +33,13 @@ Também pode ser acessada através do atributo __ doc __ na função:
  >>> print dobro.__doc__
 Esta função retorna o dobro do número x
 ```
+### Código para Android
+Para documentação de código Android, será utilizado o Javadoc, que é um gerador de documentação integrado ao Android Studio. Para mais informações sobre o Javadoc acesse:
+
+* https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html
+* https://www.oracle.com/technetwork/java/javase/documentation/index-137868.html
+
+O modelo de documentação seguirá as seguintes regras:
+
+* A Activity deverá conter um cabeçalho, com comentários javadoc(/** */), informando o autor (@author) e uma descrição da tela, os frameworks ou bibliotecas utilizadas e os links de modelos, conforme exemplo 1;
+* Os métodos utilizados deverão seguir comentários javadoc informando uma descrição, todos os parâmetros e retornos explicados. Na descrição, Explicar a lógica do método.
