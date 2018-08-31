@@ -1,3 +1,5 @@
+
+***
 ##  Introdução
 
 Nesta página serão apresentados os modelos de documentação para os códigos usados no projeto “Fechadura Automática”.
@@ -17,8 +19,9 @@ O modelo de documentação seguirá as seguintes regras:
 
 É necessário executar o comando help() para a visualização do Docstring correspondente, como mostrado no exemplo a seguir:
 
-`` >>> help(dobro)
-Help on function dobro in module __main__:``  
-``dobro(x)
-Esta função retorna o dobro do número x``
+``` 
+>>> help(dobro)
+Help on function dobro in module __main__:
 
+dobro(x)
+   Esta função retorna o dobro do número x
