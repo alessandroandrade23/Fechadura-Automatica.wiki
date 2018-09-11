@@ -18,4 +18,5 @@ O aplicativo é desenvolvido para dispositivos móveis com sistema android 4.0+,
 
 ### Visualização da Arquitetura
 
+
 ![](https://github.com/alessandroandrade23/Fechadura-Automatica/blob/master/diagrama.png)
