@@ -18,4 +18,4 @@ O aplicativo é desenvolvido para dispositivos móveis com sistema android 4.0+,
 
 ### Visualização da Arquitetura
 
-![](https://drive.google.com/a/unipar.br/file/d/1Pa4jOyo4XSi7HNZudTOuXAYAelyrVAGL/view?usp=sharing)
+![A](https://drive.google.com/a/unipar.br/file/d/1Pa4jOyo4XSi7HNZudTOuXAYAelyrVAGL/view?usp=sharing)
