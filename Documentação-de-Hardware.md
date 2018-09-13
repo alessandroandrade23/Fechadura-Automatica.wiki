@@ -54,4 +54,14 @@ especificações:
 * GND – Pino para Terra 0v
 * IN – Pino de comando do módulo. Esse é o pino responsável por ligar ou desligar o relé.
 
+### Protoboard
 
+É uma placa com furos e conexões condutoras para montagem de circuitos elétricos experimentais. A grande vantagem de usar essa placa é a possibilidade de montar, desenvolver e testar diversos circuitos eletrônicos, tudo sem ter que soldar os componentes.
+
+![](https://github.com/alessandroandrade23/Fechadura-Automatica/blob/master/6.png)
+
+### Capacitores
+Os capacitores são componentes que armazenam energia elétrica. Quando você conecta um capacitor à uma fonte de energia, o capacitor absorve energia até ficar com a mesma tensão desta fonte. Ao retirar a fonte, o capacitor continua carregado e você pode usar esta energia armazenada para alimentar um circuito. 
+A diferença de um capacitor para uma bateria é que ele carrega e descarrega muito mais rápido e pode fazer isto muito mais vezes antes de estragar.
+
+![](https://github.com/alessandroandrade23/Fechadura-Automatica/blob/master/7.png)
